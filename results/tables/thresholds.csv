@@ -1,0 +1,9 @@
+policy,compared_with,relative_effect_at_65plus_where_they_tie,reading
+age65_first,untargeted,0.2805968804297455,age65_first beats untargeted unless outreach is less than 0.28 times as effective at 65+
+age65_first,least_vaccinated,0.24202797375646862,age65_first beats least_vaccinated unless outreach is less than 0.24 times as effective at 65+
+priority_groups,untargeted,-0.3075307438520246,priority_groups beats untargeted unless outreach is less than -0.31 times as effective at 65+
+priority_groups,least_vaccinated,-0.13097491984895657,priority_groups beats least_vaccinated unless outreach is less than -0.13 times as effective at 65+
+highest_risk,untargeted,-0.12430983570575177,highest_risk beats untargeted unless outreach is less than -0.12 times as effective at 65+
+highest_risk,least_vaccinated,-0.09282849485375463,highest_risk beats least_vaccinated unless outreach is less than -0.09 times as effective at 65+
+expected_benefit,untargeted,-0.25531689210507225,expected_benefit beats untargeted unless outreach is less than -0.26 times as effective at 65+
+expected_benefit,least_vaccinated,-0.20270217836663296,expected_benefit beats least_vaccinated unless outreach is less than -0.20 times as effective at 65+

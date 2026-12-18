@@ -1,0 +1,16 @@
+# Runtime (pip install -e . installs these)
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+pyyaml>=6
+pyarrow>=14
+pyreadstat>=1.2
+# Tests only (pip install -e ".[dev]")
+pytest>=8
+statsmodels>=0.14
+samplics>=0.4
+# Results in this repository were produced with Python 3.13, numpy 2.5.3, pandas 3.0.5,
+# scipy 1.18.1, scikit-learn 1.9.1, matplotlib 3.11.2, and reproduced in a clean environment with
+# numpy 2.5.5, pandas 3.1.2 and scikit-learn 1.10.0.

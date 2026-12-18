@@ -1,0 +1,25 @@
+# Settings for the whole analysis. Outside evidence (rates, effects, costs) lives in
+# data/external/, with a source for every number.
+
+survey_year: 2025
+featured_state: 13          # FIPS code; 13 = Georgia. To change it, see "Reproduce" in the README.
+seed: 20261217
+
+paths:
+  raw: data/raw/LLCP2025XPT.zip        # the CDC file; not kept in the repository
+  interim: data/interim                 # derived person-level files; not kept in the repository
+  external: data/external
+  validation: data/validation
+  tables: results/tables
+  figures: results/figures
+
+model:
+  main: health_plan                     # predictors a health plan or clinic has on file
+  bootstrap_per_state: 200              # replicates for state-level standard errors
+
+decision:
+  budgets: [0.05, 0.10, 0.20]           # share of adults a program can contact
+  headline_budget: 0.10
+  bootstrap: 300                        # survey replicates paired with evidence draws
+  draws: 3000                           # probabilistic sensitivity analysis draws
+  georgia_contacts: [100000, 250000, 500000]

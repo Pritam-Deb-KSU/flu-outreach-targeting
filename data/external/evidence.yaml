@@ -1,0 +1,102 @@
+# Outside evidence used by the decision model. Every number is copied from the source named
+# beside it (read 17 December 2026); nothing here is estimated from BRFSS.
+
+hospitalization_rates:
+  file: cdc_flu_burden_by_season.csv
+  what: >
+    CDC's estimated flu hospitalizations and deaths per 100,000 people by age group, twelve
+    seasons (2010-11 to 2023-24, without 2019-20, whose page could not be read, and 2020-21,
+    which has no estimate).
+    These estimates already correct for under-testing.
+  source: CDC, "Estimated Flu Disease Burden", one archived page per season (URLs in the file).
+
+age_split_within_65_plus:
+  file: flusurvnet_rates_by_season.csv
+  what: >
+    Laboratory-confirmed hospitalization rates for ages 65-74 and 75+ by season. Only the ratio
+    of the two is used, to split CDC's 65+ burden rate into 65-74 and 75+.
+  source: >
+    CDC, MMWR 2025;74(34), Supplementary Table 1 (FluSurv-NET, 2010-11 to 2024-25),
+    https://stacks.cdc.gov/view/cdc/232060/cdc_232060_DS3.pdf
+
+rate_ratio_by_number_of_conditions:
+  what: >
+    Adjusted rate ratio of flu hospitalization for adults with 1, 2, 3 or 4+ underlying
+    conditions versus none (adjusted for age, sex, race, ethnicity, site, season).
+  values:            # [estimate, lower 95%, upper 95%]
+    1: [3.38, 2.80, 4.14]
+    2: [8.08, 6.67, 9.96]
+    3: [14.01, 11.31, 17.70]
+    4: [23.64, 19.30, 29.63]
+  source: >
+    Frutos AM, Tenforde MW, Sundaresan D, et al. Influenza-Associated Hospitalization Rates by
+    Underlying Conditions, 2016-2017 to 2019-2020: A Retrospective Cohort Study.
+    J Infect Dis 2025;232(4):e642-e650. doi:10.1093/infdis/jiaf164 (Table 2).
+  mapping_note: >
+    The study counted 11 conditions from medical records. BRFSS asks about six of them
+    (asthma, COPD, heart disease, stroke, diabetes, kidney disease), so a BRFSS count is a
+    lower bound on the study's count. Sensitivity analyses weaken the gradient to test this.
+
+vaccine_effectiveness_against_hospitalization:
+  what: Share of flu hospitalizations prevented in vaccinated adults (test-negative studies).
+  ages_18_64: {low: 0.27, base: 0.51, high: 0.58}
+  ages_65_plus: {low: 0.14, base: 0.37, high: 0.44}
+  source: >
+    Base and high: Rondy M, El Omeiri N, Thompson MG, et al. J Infect 2017;75(5):381-394,
+    pooled 2010-11 to 2014-15: 51% (95% CI 44-58) ages 18-64, 37% (30-44) ages 65+.
+    Low, 65+: the same review, seasons when circulating A(H3N2) differed from the vaccine
+    strain: 14%. Low, 18-64: 27%, the 2025-26 all-adult estimate quoted in
+    Am Fam Physician 2026 (AAFP 2026-2027 respiratory vaccine recommendations).
+
+outreach_effect:
+  what: >
+    Share of adults who would otherwise stay unvaccinated who get vaccinated because they were
+    contacted. Derived as (percentage-point gain) / (1 - vaccination in the comparison group).
+  text_reminder:
+    gain_points: 0.020
+    comparison_vaccinated: 0.294
+    source: >
+      Milkman KL, Gandhi L, Patel MS, et al. A 680,000-person megastudy of nudges to encourage
+      vaccination in pharmacies. PNAS 2022;119(6):e2115126119. 22 text reminders raised flu
+      vaccination by 2.0 points on average from 29.4%; no significant difference in effect by
+      age (under 65 vs 65+), sex or race.
+  reminder_trials:
+    risk_ratio: [1.29, 1.17, 1.43]
+    risk_difference: 0.09
+    source: >
+      Jacobson Vann JC, Jacobson RM, Coyne-Beasley T, Asafu-Adjei JK, Szilagyi PG. Patient
+      reminder and recall interventions to improve immunization rates. Cochrane Database Syst
+      Rev 2018;1:CD003941. Adult influenza: RR 1.29 (1.17-1.43), risk difference 9 points,
+      15 studies, 59,328 participants. The comparison-group rate is implied by the two figures.
+
+hospital_cost_per_stay:
+  what: Mean hospital cost of one adult flu hospitalization (index stay plus first ED visit).
+  low: 11384
+  base: 12556
+  high: 14494
+  source: >
+    "Economic burden and secondary complications of influenza-related hospitalization among
+    adults in the US: a retrospective cohort study", J Med Econ 2024,
+    doi:10.1080/13696998.2024.2314429. Reported range across adult age groups and two seasons
+    $11,384-$14,494; 2017/18 by age: $13,890 (18-49), $14,494 (50-64), $12,556 (65+).
+    Dollars as reported, not inflation-adjusted. Base is the 65+ value because most prevented
+    stays are in that age group.
+
+race_ethnicity_rates:
+  file: flusurvnet_race_ethnicity_rates.csv
+  what: >
+    Age-adjusted flu hospitalization rates per 100,000 by race and ethnicity, 12 seasons.
+    Used only in a sensitivity analysis of who benefits (median ratio to White persons).
+  source: >
+    CDC, MMWR Surveill Summ 2024;73(SS-6), Table 1 (FluSurv-NET, 2010-11 to 2022-23),
+    https://www.cdc.gov/mmwr/volumes/73/ss/ss7306a1.htm
+
+hospitalized_adults_with_an_underlying_condition:
+  what: >
+    Share of adults hospitalized with flu who had at least one underlying medical condition
+    (2011-12 to 2022-23 combined). Used only as a plausibility check on the risk layer. CDC's
+    list of conditions is longer than the six that BRFSS asks about.
+  values: {"18-49": 0.881, "50-64": 0.932, "65+": 0.954}
+  source: >
+    CDC, MMWR Surveill Summ 2024;73(SS-6) (FluSurv-NET),
+    https://www.cdc.gov/mmwr/volumes/73/ss/ss7306a1.htm

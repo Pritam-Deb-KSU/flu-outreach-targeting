@@ -1,0 +1,37 @@
+region,budget_share,information,label,hosp_averted_per_100k_contacts,unvaccinated_share_of_contacts,relative_to_risk_only,share_of_registry_gain_captured
+47 states and DC,0.05,none,Risk only (no information on who is vaccinated),7.935509398922023,0.41791157170904397,1.0,0.0
+47 states and DC,0.05,mailing_list,"Model: age, sex, metro area",7.968362504096285,0.42328523706363674,1.0041400121306294,0.00752587057447473
+47 states and DC,0.05,health_plan,"Model: plus diagnoses, insurance, checkups",8.03391564779612,0.4514092021015327,1.012400747567316,0.022542547768854684
+47 states and DC,0.05,health_plan_boosted_trees,"Same predictors, boosted trees",8.028912674024628,0.4461960619464223,1.0117702935510722,0.021396484622250442
+47 states and DC,0.05,full_survey,Model: every survey question,8.073554023124531,0.4695883090828373,1.017395811316317,0.031622763502550125
+47 states and DC,0.05,registry,Known vaccination status (complete registry),12.300865519407065,1.0,1.5501040829310897,1.0
+47 states and DC,0.1,none,Risk only (no information on who is vaccinated),5.660391394686276,0.41700137657375314,1.0,0.0
+47 states and DC,0.1,mailing_list,"Model: age, sex, metro area",5.663274118405046,0.44270274901692774,1.0005092799274404,0.0014164664753159963
+47 states and DC,0.1,health_plan,"Model: plus diagnoses, insurance, checkups",5.732815074114098,0.4567149720472198,1.0127948183045805,0.03558638424507755
+47 states and DC,0.1,health_plan_boosted_trees,"Same predictors, boosted trees",5.764757479469199,0.4609299733900842,1.0184379625905193,0.05128173029293315
+47 states and DC,0.1,full_survey,Model: every survey question,5.801233118626765,0.47245331544130825,1.0248819761956223,0.06920454394864611
+47 states and DC,0.1,registry,Known vaccination status (complete registry),7.695542786551553,1.0,1.3595425209952419,1.0
+47 states and DC,0.2,none,Risk only (no information on who is vaccinated),3.710259417092077,0.44537777368561277,1.0,0.0
+47 states and DC,0.2,mailing_list,"Model: age, sex, metro area",3.782513932601252,0.4844162043507213,1.0194742489369664,0.07519372777420841
+47 states and DC,0.2,health_plan,"Model: plus diagnoses, insurance, checkups",3.814386827604695,0.5016191903301039,1.0280647250790425,0.10836316740543088
+47 states and DC,0.2,health_plan_boosted_trees,"Same predictors, boosted trees",3.815554849790497,0.5015598406261286,1.0283795338442792,0.10957870309416311
+47 states and DC,0.2,full_survey,Model: every survey question,3.8326262018468937,0.5122689049453951,1.032980654719481,0.12734449378863333
+47 states and DC,0.2,registry,Known vaccination status (complete registry),4.671170887343169,1.0,1.2589876777414686,1.0
+Georgia,0.05,none,Risk only (no information on who is vaccinated),8.135507125194918,0.42913153692745243,1.0,0.0
+Georgia,0.05,mailing_list,"Model: age, sex, metro area",8.113783135668296,0.42684378663715267,0.997329731362493,-0.005275584174476243
+Georgia,0.05,health_plan,"Model: plus diagnoses, insurance, checkups",8.308255482327926,0.4737497941373257,1.0212338769390321,0.041951249237200894
+Georgia,0.05,health_plan_boosted_trees,"Same predictors, boosted trees",8.329510438207599,0.47504445323381245,1.0238464929139905,0.04711293046203204
+Georgia,0.05,full_survey,Model: every survey question,8.35169001889676,0.48295113004378587,1.0265727618911846,0.052499153132451765
+Georgia,0.05,registry,Known vaccination status (complete registry),12.253342953068687,1.0,1.5061560102530314,1.0
+Georgia,0.1,none,Risk only (no information on who is vaccinated),5.755606658174772,0.43715251135040417,1.0,0.0
+Georgia,0.1,mailing_list,"Model: age, sex, metro area",5.861313589807522,0.4720001441553168,1.0183659061347796,0.05279119472991291
+Georgia,0.1,health_plan,"Model: plus diagnoses, insurance, checkups",5.936769893944216,0.4910169644290868,1.0314759584052076,0.0904748961083533
+Georgia,0.1,health_plan_boosted_trees,"Same predictors, boosted trees",5.966933974962932,0.49119137825778086,1.0367167753703268,0.10553916720497565
+Georgia,0.1,full_survey,Model: every survey question,5.977047129330125,0.4985516566439517,1.0384738715320023,0.11058978681227831
+Georgia,0.1,registry,Known vaccination status (complete registry),7.757965804876442,1.0,1.347897148923075,1.0
+Georgia,0.2,none,Risk only (no information on who is vaccinated),3.8174649844267137,0.475437831790485,1.0,0.0
+Georgia,0.2,mailing_list,"Model: age, sex, metro area",3.8898868871984655,0.5151534168059942,1.018971202897,0.0769409536509877
+Georgia,0.2,health_plan,"Model: plus diagnoses, insurance, checkups",3.898560092177576,0.5241441518459293,1.021243183128513,0.08615535753659712
+Georgia,0.2,health_plan_boosted_trees,"Same predictors, boosted trees",3.8975019863178333,0.5219093231276567,1.0209660081278098,0.08503122697945217
+Georgia,0.2,full_survey,Model: every survey question,3.944196410851706,0.5451714948394503,1.0331977966902095,0.1346393346971296
+Georgia,0.2,registry,Known vaccination status (complete registry),4.758730972631971,1.0,1.2465683358053412,1.0

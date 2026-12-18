@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flutarget"
+version = "1.0.0"
+description = "Decision-analytic targeting of adult flu vaccination outreach with BRFSS 2025"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scipy>=1.11",
+    "scikit-learn>=1.4",
+    "matplotlib>=3.8",
+    "pyyaml>=6",
+    "pyarrow>=14",
+    "pyreadstat>=1.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "statsmodels>=0.14", "samplics>=0.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

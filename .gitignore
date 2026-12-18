@@ -1,0 +1,9 @@
+# The CDC file and person-level files derived from it are downloaded or rebuilt, not committed
+data/raw/
+data/interim/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.DS_Store

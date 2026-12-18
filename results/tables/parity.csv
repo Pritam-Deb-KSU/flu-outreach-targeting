@@ -1,0 +1,49 @@
+region,group,floor_strength,truth,hosp_averted_per_100k_contacts,relative_to_no_floor
+47 states and DC,raceeth,0.0,base,5.732815074114098,1.0
+47 states and DC,raceeth,0.0,race_ethnicity_rates,5.825139972026555,1.0
+47 states and DC,raceeth,0.5,base,5.726835609668933,0.9989569758717378
+47 states and DC,raceeth,0.5,race_ethnicity_rates,5.813868673315599,0.9980650595925449
+47 states and DC,raceeth,0.8,base,5.711343384638145,0.9962545993201652
+47 states and DC,raceeth,0.8,race_ethnicity_rates,5.799424707249751,0.9955854683492081
+47 states and DC,raceeth,1.0,base,5.667267521389139,0.9885662537727874
+47 states and DC,raceeth,1.0,race_ethnicity_rates,5.749482164956126,0.9870118473661142
+47 states and DC,urban,0.0,base,5.732815074114098,1.0
+47 states and DC,urban,0.0,race_ethnicity_rates,5.825139972026555,1.0
+47 states and DC,urban,0.5,base,5.732667066868617,0.9999741824490118
+47 states and DC,urban,0.5,race_ethnicity_rates,5.825008603333098,0.9999774479765141
+47 states and DC,urban,0.8,base,5.732803589704369,0.9999979967241956
+47 states and DC,urban,0.8,race_ethnicity_rates,5.825126344077237,0.9999976604941025
+47 states and DC,urban,1.0,base,5.714529135288347,0.9968103037357128
+47 states and DC,urban,1.0,race_ethnicity_rates,5.814756669842192,0.998217501685071
+47 states and DC,income3,0.0,base,5.732815074114098,1.0
+47 states and DC,income3,0.0,race_ethnicity_rates,5.825139972026555,1.0
+47 states and DC,income3,0.5,base,5.7240192702148835,0.9984657094663787
+47 states and DC,income3,0.5,race_ethnicity_rates,5.813502851097973,0.9980022590041672
+47 states and DC,income3,0.8,base,5.610296859484676,0.9786286121136822
+47 states and DC,income3,0.8,race_ethnicity_rates,5.681058131604237,0.9752655144572959
+47 states and DC,income3,1.0,base,5.420606773174108,0.9455401409423212
+47 states and DC,income3,1.0,race_ethnicity_rates,5.4693672739927015,0.9389246095815135
+Georgia,raceeth,0.0,base,5.936769893944216,1.0
+Georgia,raceeth,0.0,race_ethnicity_rates,6.639028347696582,1.0
+Georgia,raceeth,0.5,base,5.952799559295475,1.0027000651259215
+Georgia,raceeth,0.5,race_ethnicity_rates,6.652805372526784,1.0020751568013686
+Georgia,raceeth,0.8,base,5.91970526712872,0.9971256041382194
+Georgia,raceeth,0.8,race_ethnicity_rates,6.594989524548804,0.9933666764409799
+Georgia,raceeth,1.0,base,5.842786473733959,0.9841692668085174
+Georgia,raceeth,1.0,race_ethnicity_rates,6.5164650588435435,0.9815389719045917
+Georgia,urban,0.0,base,5.936769893944216,1.0
+Georgia,urban,0.0,race_ethnicity_rates,6.639028347696582,1.0
+Georgia,urban,0.5,base,5.936769893944218,1.0000000000000002
+Georgia,urban,0.5,race_ethnicity_rates,6.639028347696584,1.0000000000000002
+Georgia,urban,0.8,base,5.93676989394422,1.0000000000000007
+Georgia,urban,0.8,race_ethnicity_rates,6.639028347696586,1.0000000000000004
+Georgia,urban,1.0,base,5.871242525650499,0.9889624544214592
+Georgia,urban,1.0,race_ethnicity_rates,6.577757730971145,0.990771146993717
+Georgia,income3,0.0,base,5.936769893944216,1.0
+Georgia,income3,0.0,race_ethnicity_rates,6.639028347696582,1.0
+Georgia,income3,0.5,base,5.923432441297186,0.997753415934036
+Georgia,income3,0.5,race_ethnicity_rates,6.605917460872934,0.9950126908502904
+Georgia,income3,0.8,base,5.670115433502621,0.9550842520082183
+Georgia,income3,0.8,race_ethnicity_rates,6.264513201236296,0.9435888616757865
+Georgia,income3,1.0,base,5.4200624623574205,0.9129648881770099
+Georgia,income3,1.0,race_ethnicity_rates,5.979254967243885,0.9006219967893937

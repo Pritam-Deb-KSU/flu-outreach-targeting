@@ -1,0 +1,55 @@
+region,budget_share,policy,probability_best
+47 states and DC,0.05,untargeted,0.0
+47 states and DC,0.05,least_vaccinated,0.0
+47 states and DC,0.05,age65_first,0.0
+47 states and DC,0.05,priority_groups,0.0
+47 states and DC,0.05,highest_risk,0.008
+47 states and DC,0.05,expected_benefit,0.992
+47 states and DC,0.1,untargeted,0.0
+47 states and DC,0.1,least_vaccinated,0.0
+47 states and DC,0.1,age65_first,0.0
+47 states and DC,0.1,priority_groups,0.0
+47 states and DC,0.1,highest_risk,0.32866666666666666
+47 states and DC,0.1,expected_benefit,0.6713333333333333
+47 states and DC,0.2,untargeted,0.0
+47 states and DC,0.2,least_vaccinated,0.0
+47 states and DC,0.2,age65_first,0.0
+47 states and DC,0.2,priority_groups,0.0
+47 states and DC,0.2,highest_risk,0.12933333333333333
+47 states and DC,0.2,expected_benefit,0.8706666666666667
+Georgia,0.05,untargeted,0.0
+Georgia,0.05,least_vaccinated,0.0
+Georgia,0.05,age65_first,0.0
+Georgia,0.05,priority_groups,0.0
+Georgia,0.05,highest_risk,0.17866666666666667
+Georgia,0.05,expected_benefit,0.8213333333333334
+Georgia,0.1,untargeted,0.0
+Georgia,0.1,least_vaccinated,0.0
+Georgia,0.1,age65_first,0.0
+Georgia,0.1,priority_groups,0.0
+Georgia,0.1,highest_risk,0.18
+Georgia,0.1,expected_benefit,0.82
+Georgia,0.2,untargeted,0.0
+Georgia,0.2,least_vaccinated,0.0
+Georgia,0.2,age65_first,0.0
+Georgia,0.2,priority_groups,0.0
+Georgia,0.2,highest_risk,0.25
+Georgia,0.2,expected_benefit,0.75
+Georgia,0.011337568973518047,untargeted,0.0
+Georgia,0.011337568973518047,least_vaccinated,0.0
+Georgia,0.011337568973518047,age65_first,0.0
+Georgia,0.011337568973518047,priority_groups,0.0
+Georgia,0.011337568973518047,highest_risk,0.21733333333333332
+Georgia,0.011337568973518047,expected_benefit,0.7826666666666666
+Georgia,0.028343922433795115,untargeted,0.0
+Georgia,0.028343922433795115,least_vaccinated,0.0
+Georgia,0.028343922433795115,age65_first,0.0
+Georgia,0.028343922433795115,priority_groups,0.0
+Georgia,0.028343922433795115,highest_risk,0.8606666666666667
+Georgia,0.028343922433795115,expected_benefit,0.13933333333333334
+Georgia,0.05668784486759023,untargeted,0.0
+Georgia,0.05668784486759023,least_vaccinated,0.0
+Georgia,0.05668784486759023,age65_first,0.0
+Georgia,0.05668784486759023,priority_groups,0.0
+Georgia,0.05668784486759023,highest_risk,0.18733333333333332
+Georgia,0.05668784486759023,expected_benefit,0.8126666666666666
