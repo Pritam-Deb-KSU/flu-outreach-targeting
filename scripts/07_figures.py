@@ -46,7 +46,8 @@ def main() -> None:
     real = b[b["policy"] != "registry"].set_index("policy")
     assert real["new_vaccinations_per_100k_contacts"].idxmax() == real["hosp_averted_per_100k_contacts"].idxmin() == "least_vaccinated"
     plots.fig_tradeoff(
-        b, "The rule that produces the most new vaccinations prevents the fewest hospital stays.",
+        b, "Reminding the least-vaccinated adults first adds many more vaccinations than\n"
+        "no targeting, but prevents the fewest hospital stays.",
         f"Each point is one targeting rule. A program contacts {head:.0%} of adults with a text reminder, {us}.",
         src, out / "fig3_coverage_versus_prevention.png")
 

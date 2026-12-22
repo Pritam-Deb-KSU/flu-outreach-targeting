@@ -63,6 +63,8 @@ def main() -> None:
     c = pick(comp, us, head).set_index(["policy", "compared_with"])
     rel = b["relative_to_untargeted"]
     hosp = b["hosp_averted_per_100k_contacts"]
+    shots = b["new_vaccinations_per_100k_contacts"]
+    more_shots = shots["least_vaccinated"] / shots["untargeted"] - 1
     L = []
     add = L.append
 
@@ -77,7 +79,8 @@ def main() -> None:
     lv, hr, eb, a65 = (c.loc[("least_vaccinated", "untargeted")], c.loc[("expected_benefit", "highest_risk")],
                        c.loc[("registry", "expected_benefit")], c.loc[("age65_first", "untargeted")])
     add(f"1. **Contacting the adults least likely to be vaccinated backfires.** It is the obvious use of a "
-        f"prediction model, and it produces the most new vaccinations. But it prevents only {rel['least_vaccinated']:.2f} "
+        f"prediction model, and it brings in {more_shots:.0%} more new vaccinations than contacting adults at random. "
+        f"But it prevents only {rel['least_vaccinated']:.2f} "
         f"times as many hospital stays as contacting adults at random (UI {lv['ratio_lo']:.2f} to {lv['ratio_hi']:.2f}), "
         f"and it was worse than random in {1 - lv['probability_better']:.0%} of {cfg['decision']['draws']:,} "
         "uncertainty draws. The least-vaccinated adults are young, and young adults are rarely hospitalized for flu.")

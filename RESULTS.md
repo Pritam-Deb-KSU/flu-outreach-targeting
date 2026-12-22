@@ -6,7 +6,7 @@
 
 **Question.** A health department can afford to contact only some adults about the flu vaccine. Who should it contact first to prevent the most hospital stays?
 
-1. **Contacting the adults least likely to be vaccinated backfires.** It is the obvious use of a prediction model, and it produces the most new vaccinations. But it prevents only 0.54 times as many hospital stays as contacting adults at random (UI 0.35 to 0.82), and it was worse than random in 100% of 3,000 uncertainty draws. The least-vaccinated adults are young, and young adults are rarely hospitalized for flu.
+1. **Contacting the adults least likely to be vaccinated backfires.** It is the obvious use of a prediction model, and it brings in 46% more new vaccinations than contacting adults at random. But it prevents only 0.54 times as many hospital stays as contacting adults at random (UI 0.35 to 0.82), and it was worse than random in 100% of 3,000 uncertainty draws. The least-vaccinated adults are young, and young adults are rarely hospitalized for flu.
 2. **Contacting the highest-risk adults first works.** Ranking adults by age and number of chronic conditions prevents 4.9 times as many hospital stays as no targeting (UI 3.7 to 6.0). An age-65 cut-off alone gets 2.2 times (UI 1.5 to 2.8).
 3. **The prediction model adds almost nothing to the risk ranking.** Multiplying risk by the model's predicted chance of being unvaccinated changes the result by +1.3% (ratio UI 0.97 to 1.08). A model with every survey question adds +2.5%.
 4. **Vaccination records would add far more.** Knowing who is actually unvaccinated raises the result a further 35% (UI 30% to 39%). For this decision, complete vaccination records are worth much more than a better prediction model.
